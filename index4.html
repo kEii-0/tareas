@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Modal Popup</title>
+</head>
+
+<body>
+
+<center>
+  <p>
+    <b>NIVEL:</b> 
+    <a href="index.html">1</a> | 
+    <a href="index2.html">2</a> | 
+    <a href="index3.html">3</a> | 
+    <a href="index4.html">4</a> | 
+    <a href="index5.html">5</a>
+  </p>
+
+  <hr width="50%">
+
+  <br>
+  <h1>EL MISTERIO DEL CAPITÁN</h1>
+  <p>Has encontrado un cofre viejo en la arena...</p>
+  
+  <br>
+
+  <table border="0" cellpadding="20" bgcolor="#5D4037" style="border-radius: 15px;">
+    <tr>
+      <td align="center">
+        <button id="openBtn" style="padding: 15px 30px; cursor: pointer;">
+           <b>ABRIR EL COFRE</b>
+        </button>
+      </td>
+    </tr>
+  </table>
+
+  <p><small>(Haz clic para ver qué hay dentro)</small></p>
+
+  <div id="modal" class="modal-overlay">
+    <div class="modal-box">
+      <button id="closeBtn" class="modal-close">×</button>
+      
+      <h3 style="color: #D4AF37;">¡TESORO ENCONTRADO!</h3>
+      <hr>
+      <p><i>"No todo lo que brilla es oro, pero este mensaje sí es para ti."</i></p>
+      <p><b>¡Felicidades! Has dominado el mundo con tu sabiduría.</b></p>
+      
+    </div>
+  </div>
+
+</center>
+
+<link rel="stylesheet" href="index4.css">
+<script src="index4.js"></script>

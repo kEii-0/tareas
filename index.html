@@ -1,0 +1,42 @@
+<center>
+  <p>
+    <b>NIVEL:</b> 
+    <a href="index.html">1</a> | 
+    <a href="index2.html">2</a> | 
+    <a href="index3.html">3</a> | 
+    <a href="index4.html">4</a> | 
+    <a href="index5.html">5</a>
+  </p>
+
+  <hr width="50%">
+
+  <h1>¡CLIC!</h1>
+  <p>¡Sube tu puntuación al máximo!</p>
+
+  <table border="5" cellpadding="30">
+    <tr>
+      <td align="center">
+        <p id="count" style="font-size:40px;">0</p>
+      </td>
+    </tr>
+  </table>
+
+  <br>
+
+  <button onclick="increaseCount()">Subir Puntos (+)</button>
+  <button onclick="decreaseCount()">Bajar Puntos (-)</button>
+  
+  <br><br>
+
+  <button onclick="resetCount()">Reiniciar Juego</button>
+  <br><br>
+  
+  <fieldset style="width: 200px;">
+    <legend>Memoria</legend>
+    <button onclick="saveCount()">Guardar Record</button>
+    <button onclick="loadCount()">Cargar Record</button>
+  </fieldset>
+
+</center>
+
+<script src="index.js"></script>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>To-Do List</title>
+</head>
+
+<body>
+
+<center>
+  <p>
+    <b>NIVEL:</b> 
+    <a href="index.html">1</a> | 
+    <a href="index2.html">2</a> | 
+    <a href="index3.html">3</a> | 
+    <a href="index4.html">4</a> | 
+    <a href="index5.html">5</a>
+  </p>
+
+  <hr width="50%">
+
+  <h1>¡MI MALETA DE AVENTURAS!</h1>
+  <p><i>Escribe lo que no quieres olvidar en tu próximo destino:</i></p>
+
+  <table border="0" cellpadding="10" bgcolor="#E0F7FA">
+    <tr>
+      <td align="center">
+        <input id="task" placeholder="Ej: Protector solar">
+        <button onclick="addTask()">Agregar a la maleta</button>
+        </td>
+    </tr>
+  </table>
+
+  <br>
+
+  <table border="1" width="300" cellpadding="15">
+    <tr>
+      <td align="left" bgcolor="#FFFDE7">
+        <b>📋 Cosas por empacar:</b>
+        <br><br>
+        <ul id="list"></ul>
+        </td>
+    </tr>
+  </table>
+
+  <br>
+
+  <button onclick="clearAll()">Vaciar toda la maleta</button>
+
+  <br><br>
+  <hr width="20%">
+  <p><small>¡Buen viaje, explorador!</small></p>
+
+</center>
+
+<script src="index3.js"></script>
